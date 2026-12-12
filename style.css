@@ -72,19 +72,14 @@ a {
 }
 
 .wordmark {
-  width: fit-content;
-  font-family: var(--display);
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -.085em;
-  white-space: nowrap;
+  display: block;
+  width: clamp(120px, 10vw, 140px);
 }
 
-.wordmark span {
-  margin-left: 3px;
-  font: 9px var(--body);
-  vertical-align: top;
-  letter-spacing: 0;
+.wordmark img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .navigation {
@@ -200,6 +195,23 @@ h1, h2, h3, p {
   line-height: 1.8;
 }
 
+.launch-date {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 26px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+
+.launch-date span {
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 255, 255, .38);
+  color: rgba(255, 255, 255, .72);
+  font-size: 9px;
+}
+
 .button {
   display: inline-flex;
   min-height: 52px;
@@ -271,25 +283,14 @@ h1, h2, h3, p {
   animation-duration: 48s;
 }
 
-.art-wordmark {
+.hero-logo {
   position: absolute;
   top: 50%;
   left: 50%;
+  width: min(78%, 380px);
+  height: auto;
+  filter: invert(1);
   transform: translate(-50%, -55%);
-  color: var(--paper);
-  font-family: var(--display);
-  font-size: clamp(76px, 12vw, 162px);
-  font-weight: 700;
-  letter-spacing: -.12em;
-}
-
-.art-wordmark span {
-  display: inline-block;
-  margin-left: 4px;
-  color: var(--accent);
-  font: 12px var(--body);
-  letter-spacing: 0;
-  vertical-align: top;
 }
 
 .route-label {
@@ -560,7 +561,7 @@ h1, h2, h3, p {
 }
 
 .footer-wordmark {
-  font-size: 15px;
+  width: 126px;
 }
 
 .site-footer > p, .footer-links a {
@@ -697,7 +698,7 @@ h1, h2, h3, p {
   }
 
   .wordmark {
-    font-size: 16px;
+    width: 124px;
   }
 
   .header-link {
@@ -735,10 +736,6 @@ h1, h2, h3, p {
     width: 75vw;
     transform: none;
     opacity: .56;
-  }
-
-  .art-wordmark {
-    font-size: 100px;
   }
 
   .hero-index {
@@ -804,22 +801,4 @@ h1, h2, h3, p {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
   }
-}
-
-
-.launch-date {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 26px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: .12em;
-}
-
-.launch-date span {
-    padding: 8px 10px;
-    border: 1px solid rgba(255, 255, 255, .38);
-    color: rgba(255, 255, 255, .72);
-    font-size: 9px;
 }
