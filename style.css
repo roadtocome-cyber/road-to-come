@@ -805,3 +805,21 @@ h1, h2, h3, p {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+.launch-date {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 26px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .12em;
+}
+
+.launch-date span {
+    padding: 8px 10px;
+    border: 1px solid rgba(255, 255, 255, .38);
+    color: rgba(255, 255, 255, .72);
+    font-size: 9px;
+}
